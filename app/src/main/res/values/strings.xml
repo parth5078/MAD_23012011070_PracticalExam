@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Tech Conference 2025</string>
+    <string name="conference_title">Tech Conference 2025</string>
+    <string name="conference_location">Mehsana, Gujarat | 2.5 km away</string>
+    <string name="conference_description">Join us for a deep dive into the future of technology.</string>
+    <string name="live_updates">Live Updates Active</string>
+    <string name="featured_speakers">Featured Speakers</string>
+    <string name="schedule">Schedule</string>
+    <string name="reviews">Reviews</string>
+    <string name="buy_tickets">Buy Tickets</string>
+    <string name="calendar">Calendar</string>
+    <string name="filter_all">ALL</string>
+    <string name="filter_keynote">KEYNOTE</string>
+    <string name="filter_workshop">WORKSHOP</string>
+    <string name="filter_networking">NETWORKING</string>
+    <string name="speaker_emily">Dr. Emily Chen</string>
+    <string name="speaker_emily_title">AI Researcher</string>
+    <string name="speaker_jake">Jake Wharton</string>
+    <string name="speaker_jake_title">Android GDE</string>
+    <string name="speaker_sarah">Sarah Connor</string>
+    <string name="speaker_sarah_title">Security Expert</string>
+    <string name="event_opening">Opening Ceremony</string>
+    <string name="event_ai">The Future of AI</string>
+    <string name="event_kotlin">Kotlin Multiplatform</string>
+    <string name="event_lunch">Lunch &amp; Connect</string>
+    <string name="event_cloud">Cloud Scalability</string>
+    <string name="reviewer_alice">Alice Johnson</string>
+    <string name="review_alice">Great event! Well-organized.</string>
+    <string name="reviewer_bob">Bob Smith</string>
+    <string name="review_bob">Loved the keynote!</string>
+    <string name="reviewer_charlie">Charlie Davis</string>
+    <string name="review_charlie">Workshops were crowded.</string>
+</resources>
